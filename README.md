@@ -187,4 +187,4 @@ failure diagnoses, governance arguments, and written analysis are my own.
 
 ---
 
-*Pratik Gond · NIT Kurukshetra · pratikgond2005@gmail.com · [github.com/pratik2374](https://github.com/pratik2374)*
+*Pratik Gond · NIT Kurukshetra · 123103006@nitkkr.ac.in · [github.com/pratik2374](https://github.com/pratik2374)*
